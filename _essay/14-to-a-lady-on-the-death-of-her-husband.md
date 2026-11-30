@@ -3,6 +3,11 @@ title: To A Lady On The Death Of Her Husband.
 order: 15
 byline: Myra
 ---
+<style>
+.aside, .aside-note, aside {
+clear: right !important;
+}
+</style> 
 ## Critical Introduction to "To A Lady On The Death Of Her Husband"
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;“To a Lady on the Death of Her Husband” is an elegy Philis Wheatley Peters wrote in Boston for Dr. Thomas Leonard who had passed away in 1771 at the age of twenty-seven. The poem was originally titled “To Mrs. Leonard, on the Death of her Husband”, but was changed in 1773 while Peters was compiling her book Poems on Various Subjects, Religious and Moral (Carretta 176). It was dedicated to Thankfull Hubbard Leonard, the wife of Thomas Leonard, to help her through her grief after his passing (Carretta 176). Thankfull Leonard was a childhood friend and neighbor of the Wheatley family and attended the same church as Philis Wheatley Peters (Brooks, 11). Along with being elegy dedicated to an acquaintance, this introduction seeks to highlight how the components in this poem reflect the way Wheatley may have processed her own grief. 
 
