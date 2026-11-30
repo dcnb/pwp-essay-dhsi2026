@@ -52,7 +52,7 @@ Word count: 1578
 <br>ADIEU, New-England’s smiling meads,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Adieu, the flow’ry plain:
 <br>I leave thine op’ning charms, O spring,
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And tempt the roaring main. {% include essay/feature/aside.html text="(Ocean) referring to the Atlantic Ocean" %} 
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And tempt the roaring main.{% include essay/feature/aside.html text="(Ocean) referring to the Atlantic Ocean" %} 
 
                  II.
                  
@@ -147,10 +147,7 @@ Word count: 1578
 
 ### Historical Context and Publication
 <p align="center">
-  <img src="{{ '/objects/map.jpg' | relative_url }}" width="600">
-  <br>
-  <em>Hydrographical Map of the Atlantic Ocean, William Gerard de Brahm, 1771. Boston Public Library</em>
-</p>
+  {% include essay/feature/image-gallery.html objectid="https://bpldcassets.blob.core.windows.net/derivatives/images/commonwealth:3f462v585/image_access_800.jpg" alt="Historical map of the Atlantic Ocean" caption="Hydrographical Map of the Atlantic Ocean, William Gerard de Brahm, 1771." source="Boston Public Library" width="70" %}
 
 This is a map that Calef, the ship captain oh Phillis Wheatley likely would have used before the voyage from New England to London.
 
@@ -159,6 +156,10 @@ Phillis Wheatley’s “A Farewel to America” reflects upon her experiences in
 > There was even a report that she was bound for England in response to an invitation by the Countess of Huntingdon.
 
 (Isani 124)
+
+{% include essay/feature/image-gallery.html objectid="https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/30/2023/09/Massachusetts-Spy-1773-May-27_1-scaled-e1695048960588-654x1024.jpeg" alt="Massachusetts Spy newspaper, 1773" caption="The Massachusetts Spy, May 1773." source="Boston Public Library, Rare Books Department" width="50" %}
+
+Boston Newspapers original publication of A Farewel to America in May 27, 1773
 
 This report reflects the recognition Wheatley had acquired through her poetry and the public curiosity surrounding her journey. Such historical circumstances are significant when considering the emotional atmosphere established throughout “A Farewel to America,” particularly because her departure represented an important transition in both her personal life and literary career. Although Wheatley remained enslaved at the time of her departure, her growing reputation as a poet had already extended beyond the geographical boundaries of New England. Another important historical consideration is Wheatley’s relationship with Susanna Wheatley, whose family enslaved her and facilitated her education. Wheatley directly references Susanna in the poem, describing how she “mourns” at the prospect of her departure. This expression of grief suggests an emotional attachment between the two women, complicating the relationship between Wheatley’s experiences of enslavement and the personal connections she developed in America. The inclusion of Susanna is particularly significant because it reinforces the mournful atmosphere of the poem, suggesting that Wheatley’s departure involved leaving behind meaningful personal relationships rather than simply escaping an oppressive environment. Most importantly, the distinction between the poem’s composition on May 7 and Wheatley’s probable departure on May 8 provides an essential framework for interpreting its emotional atmosphere (Isani 123). Rather than understanding the poem as a reflection written during her voyage across the Atlantic, it can be interpreted as an expression of her emotional state immediately before leaving America. This contextual distinction is particularly relevant to the juxtaposition between her mournful descriptions of New England and her anticipation of arriving in London. Wheatley’s descriptions of the geographical landscape, her relationship with Susanna, and her mythological references to the anticipated arrival in Britain can therefore be understood as expressions of both emotional attachment and uncertainty about her future. Ultimately, understanding the historical circumstances of the poem’s composition and publication provides a framework through which Wheatley’s conflicting emotions can be interpreted, revealing how her departure represented a transition between the familiarity of New England and the uncertainty of London. Another crucial detail in Wheatley’s journey to London is that her departure from London back to America was due to her Mistress (Susannah Wheatley) becoming ill. This is written by Sara Dunlap Jackson as she writes in *Letters of Phillis Wheatley and Susanna Wheatley*:
 
@@ -187,17 +188,16 @@ The letter reads:
 >Word Count: 955
 
 <p align="center">
-  <img src="{{ '/objects/letterpwp.jpg' | relative_url }}" width="350" alt="Letter from Phillis Wheatley">
-  <br>
-  <em>Phillis Wheatley's letter to Reverend Samuel Hopkins, May 6, 1774. Illustrates the format, style, and handwriting of Wheatley's letters. Via Boston Public Library.</em>
-</p>
+{% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %}
 
 ## Works Cited
-John Gerar William De Brahm, Hydrographical map of the Atlantic Ocean, extending from the southernmost part of North America to Europe, American Revolutionary Geographies Online. https://www.argomaps.org/maps/commonwealth:3f462v57w/ 
+De Brahm, John Gerar William. A Hydrographical Map of the Atlantic Ocean. 1771. Norman B. Leventhal Map & Education Center, Boston Public Library, https://collections.leventhalmap.org/search/commonwealth:3f462v57w.
 
 Isani, Mukhtar Ali. “Wheatley’s Departure for London and Her ‘Farewel to America.’” South Atlantic Bulletin, vol. 42, no. 4, 1977, pp. 123–29. JSTOR, https://doi.org/10.2307/3199034. 
 
-Phillis Wheatley, Turning to Literature to Prove Equality, Boston Literary History, 2023, https://www.bostonliteraryhistory.com/chapter-2/phillis-wheatley-1753%e2%80%931784-reverend-samuel-hopkins-1721%e2%80%931803.html 
+Massachusetts Spy. May 1773. Boston Public Library, Rare Books Department, https://www.bpl.org/blogs/post/tracing-the-life-of-phillis-wheatley-peters/.
+
+Wheatley, Phillis. Letter to Reverend Samuel Hopkins. 6 May 1774. Boston Public Library, Rare Books & Manuscripts. Forgotten Chapters of Boston’s Literary History, www.bostonliteraryhistory.com/chapter-2/phillis-wheatley-1753–1784-reverend-samuel-hopkins-1721–1803.html.
 
 Wheatley, Phillis, et al. “Letters of Phillis Wheatley and Susanna Wheatley.” The Journal of Negro History, vol. 57, no. 2, 1972, pp. 211–15. JSTOR, https://doi.org/10.2307/2717232.
 
