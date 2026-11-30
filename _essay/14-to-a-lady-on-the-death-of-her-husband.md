@@ -14,6 +14,7 @@ byline: Myra
 
 Word count: 878
 
+## "To A Lady On The Death Of Her Husband"
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; GRIM monarch! see, depriv’d of vital breath,
 <br>A young phyſ{% include essay/feature/aside.html text="The long ‘S’ which Peters includes in her writing resembles a lowercase letter ‘f’ without the cross stroke. The long ‘S’ is an outdated form from the eighteenth century which was used in specific contexts such as at the beginning of and middle of a word (Fens-De Zeeuw 321). Despite their different shapes, both the short and long form are read as the letter ‘s’ wherever they appear." %}ician in the duſt of death:
 <br>Doſt thou go on inceſſant to deſtroy,
