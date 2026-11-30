@@ -3,6 +3,11 @@ title: An Hymn To The Morning.
 order: 20
 byline: Nareka
 ---
+<style>
+.aside, .aside-note, aside {
+clear: right !important;
+}
+</style> 
 ## Critical Introduction to "An Hymn to the Morning"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Phillis Wheatley Peters’s poem, “An Hymn to the
 Morning,” published in her 1773 book, _Poems on Various Subjects, Religious and Moral_,
