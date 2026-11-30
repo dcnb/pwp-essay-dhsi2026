@@ -3,6 +3,11 @@ title: Goliath of Gath. 1 Sam. Chap. xvii.
 order: 16
 byline: Kathryn Davidson
 ---
+<style>
+.aside, .aside-note, aside {
+clear: right !important;
+}
+</style> 
 ## Critical Introduction to "Goliath of Gath"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Phillis Wheatley’s poem “Goliath of Gath” is one of her longer poems and one of a minority that are not occasional poems from her published collection _Poems on Various Subjects, Religious and Moral_. “Goliath of Gath” is a short epic retelling of the Biblical narrative of David and Goliath and places Wheatley’s understanding of Romantic ideals, neoclassical traditions, and Biblical familiarity on full display. However, the poem is more than a display of African intellectual ability, which sadly was in need of proving at the time, but also a rebuttal against arguments holding up the institution of slavery. As “Wheatley’s tenuous position as a slave and her dependence on the support of white patrons limited her ability to criticize … slavery directly”, she instead subtly works within ideologies that would be familiar to educated elites to destabilize the support for slavery from within their own preexisting beliefs (Hairston 32). Wheatley draws upon the Romantic conception of the corruptive power of civilization to question whether Africa or Britain would be more morally superior, neoclassical form and allusion to further emphasise the Romantic point by pitting the neoclassical gods against God thus suggesting that prized, civilized education has replaced God like an idol, and carefully selects the Biblical source narrative to represent a struggle against oppression and the hope for divine deliverance to demonstrate the hypocrisy and immorality within arguments upholding the institution of slavery.
 
