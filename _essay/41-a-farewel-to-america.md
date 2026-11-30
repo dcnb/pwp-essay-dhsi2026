@@ -141,7 +141,7 @@ Word count: 1578
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Boston, May 7, 1773.
 
 {% include essay/feature/image-gallery.html
-   objectid="pwp_18;pwp_19;pwp_20" %}
+   objectid="pwp_118;pwp_119;pwp_120_pwp_121" %}
 
 ## Contextual Accompaniment to "A Farewel To America. To Mrs. S.W."
 
