@@ -185,11 +185,11 @@ The letter reads:
 
 (Jackson 215)
 
-Word count: 955
-
 <p align="center">
 {% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %} 
 </p>
+
+Word count: 955
 
 ## Works Cited
 De Brahm, John Gerar William. A Hydrographical Map of the Atlantic Ocean. 1771. Norman B. Leventhal Map & Education Center, Boston Public Library, https://collections.leventhalmap.org/search/commonwealth:3f462v57w.
