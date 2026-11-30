@@ -65,7 +65,7 @@ Word count: 1578
                  
 <br>Celestial maid of rosy hue,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O let me feel thy reign!
-<br> I languish till thy face I view,
+<br>I languish till thy face I view,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thy vanish’d joys regain.
 
                  IV.
@@ -114,7 +114,7 @@ Word count: 1578
                  
 <br>Why, Phoebus{% include essay/feature/aside.html text="descriptive word to describe Apollo, Greek God of the sun" %}, moves thy car so slow?  
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;So slow thy rising ray?
-<br> Give us the famous town to view,
+<br>Give us the famous town to view,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thou glorious king of day!
 
                  XI.
@@ -141,7 +141,7 @@ Word count: 1578
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Boston, May 7, 1773.
 
 {% include essay/feature/image-gallery.html
-   objectid="pwp_118;pwp_119;pwp_120_pwp_121" %}
+   objectid="pwp_118;pwp_119;pwp_120;pwp_121" %}
 
 ## Contextual Accompaniment to "A Farewel To America. To Mrs. S.W."
 
@@ -178,17 +178,18 @@ This letter is written on June 27th, much longer than her departure to London. H
 The letter reads:
 
 > Madam I rec'd with mixed sensations of pleasure & disappiontment your Ladiship's message favored by Mr. Rien acquainting us with your pleasure that my Master & I should wait upon you in So. Wales, delighted with your Ladiship Condescention to me so unworthy of it. Am sorry to acquaint your Ladiship that the Ship is certainly to Sail next Thursday (on) which I must return to America. I long to see my Friend there, (I am) extremely reluctant to go without having first seen your Ladiship. It gives me very great satisfaction to hear of an African so worth to be honored with your Ladiship's approbation & Friendship as him whom you call your Brother. I rejoice with your Ladiship in that Friend of Mental Felicity which you cannot but be possessed of, in the consideration of your exceeding great reward. My great opinion of your Ladiship's goodness, leads to believe, I have an interest in, your most happy hours of communion, with your most indulgent Father and our great & common Benifactor
->
+
 > With greatest humility I am most dutifully
->
+
 > Your Ladiship's obed't Sevt Phillis Wheatley
 
 (Jackson 215)
 
->Word Count: 955
+Word count: 955
 
 <p align="center">
-{% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %}
+{% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %} 
+</p>
 
 ## Works Cited
 De Brahm, John Gerar William. A Hydrographical Map of the Atlantic Ocean. 1771. Norman B. Leventhal Map & Education Center, Boston Public Library, https://collections.leventhalmap.org/search/commonwealth:3f462v57w.
