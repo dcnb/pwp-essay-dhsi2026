@@ -52,7 +52,7 @@ Word count: 1578
 <br>ADIEU, New-England’s smiling meads,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Adieu, the flow’ry plain:
 <br>I leave thine op’ning charms, O spring,
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And tempt the roaring main.{% include essay/feature/aside.html text="(Ocean) referring to the Atlantic Ocean" %} 
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And tempt the roaring main. {% include essay/feature/aside.html text="(Ocean) referring to the Atlantic Ocean" %} 
 
                  II.
                  
@@ -65,7 +65,7 @@ Word count: 1578
                  
 <br>Celestial maid of rosy hue,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O let me feel thy reign!
-<br>I languish till thy face I view,
+<br> I languish till thy face I view,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thy vanish’d joys regain.
 
                  IV.
@@ -114,7 +114,7 @@ Word count: 1578
                  
 <br>Why, Phoebus{% include essay/feature/aside.html text="descriptive word to describe Apollo, Greek God of the sun" %}, moves thy car so slow?  
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;So slow thy rising ray?
-<br>Give us the famous town to view,
+<br> Give us the famous town to view,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thou glorious king of day!
 
                  XI.
@@ -148,6 +148,7 @@ Word count: 1578
 ### Historical Context and Publication
 <p align="center">
   {% include essay/feature/image-gallery.html objectid="https://bpldcassets.blob.core.windows.net/derivatives/images/commonwealth:3f462v585/image_access_800.jpg" alt="Historical map of the Atlantic Ocean" caption="Hydrographical Map of the Atlantic Ocean, William Gerard de Brahm, 1771." source="Boston Public Library" width="70" %}
+</p>
 
 This is a map that Calef, the ship captain oh Phillis Wheatley likely would have used before the voyage from New England to London.
 
@@ -178,27 +179,31 @@ This letter is written on June 27th, much longer than her departure to London. H
 The letter reads:
 
 > Madam I rec'd with mixed sensations of pleasure & disappiontment your Ladiship's message favored by Mr. Rien acquainting us with your pleasure that my Master & I should wait upon you in So. Wales, delighted with your Ladiship Condescention to me so unworthy of it. Am sorry to acquaint your Ladiship that the Ship is certainly to Sail next Thursday (on) which I must return to America. I long to see my Friend there, (I am) extremely reluctant to go without having first seen your Ladiship. It gives me very great satisfaction to hear of an African so worth to be honored with your Ladiship's approbation & Friendship as him whom you call your Brother. I rejoice with your Ladiship in that Friend of Mental Felicity which you cannot but be possessed of, in the consideration of your exceeding great reward. My great opinion of your Ladiship's goodness, leads to believe, I have an interest in, your most happy hours of communion, with your most indulgent Father and our great & common Benifactor
-
+>
 > With greatest humility I am most dutifully
-
+>
 > Your Ladiship's obed't Sevt Phillis Wheatley
 
 (Jackson 215)
 
 <p align="center">
-{% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %} 
+{% include essay/feature/image-gallery.html objectid="https://www.bostonliteraryhistory.com/sites/default/files/styles/large/public/philliswheatleyletterc45f.jpg?itok=uoz3fnvB" alt="Handwritten letter from Phillis Wheatley" caption="A handwritten letter from Phillis Wheatley." source="Boston Literary History" width="50" %}
 </p>
 
-Word count: 955
+>Word Count: 955
+
+<p align="center">
+  <img src="{{ '/objects/letterpwp.jpg' | relative_url }}" width="350" alt="Letter from Phillis Wheatley">
+  <br>
+  <em>Phillis Wheatley's letter to Reverend Samuel Hopkins, May 6, 1774. Illustrates the format, style, and handwriting of Wheatley's letters. Via Boston Public Library.</em>
+</p>
 
 ## Works Cited
-De Brahm, John Gerar William. A Hydrographical Map of the Atlantic Ocean. 1771. Norman B. Leventhal Map & Education Center, Boston Public Library, https://collections.leventhalmap.org/search/commonwealth:3f462v57w.
+John Gerar William De Brahm, Hydrographical map of the Atlantic Ocean, extending from the southernmost part of North America to Europe, American Revolutionary Geographies Online. https://www.argomaps.org/maps/commonwealth:3f462v57w/ 
 
 Isani, Mukhtar Ali. “Wheatley’s Departure for London and Her ‘Farewel to America.’” South Atlantic Bulletin, vol. 42, no. 4, 1977, pp. 123–29. JSTOR, https://doi.org/10.2307/3199034. 
 
-Massachusetts Spy. May 1773. Boston Public Library, Rare Books Department, https://www.bpl.org/blogs/post/tracing-the-life-of-phillis-wheatley-peters/.
-
-Wheatley, Phillis. Letter to Reverend Samuel Hopkins. 6 May 1774. Boston Public Library, Rare Books & Manuscripts. Forgotten Chapters of Boston’s Literary History, www.bostonliteraryhistory.com/chapter-2/phillis-wheatley-1753–1784-reverend-samuel-hopkins-1721–1803.html.
+Phillis Wheatley, Turning to Literature to Prove Equality, Boston Literary History, 2023, https://www.bostonliteraryhistory.com/chapter-2/phillis-wheatley-1753%e2%80%931784-reverend-samuel-hopkins-1721%e2%80%931803.html 
 
 Wheatley, Phillis, et al. “Letters of Phillis Wheatley and Susanna Wheatley.” The Journal of Negro History, vol. 57, no. 2, 1972, pp. 211–15. JSTOR, https://doi.org/10.2307/2717232.
 
