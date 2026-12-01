@@ -25,13 +25,16 @@ This approach is reflected in the subject terms used to enrich each poem’s met
 The chosen poems in this digital edition are accompanied by analytical materials to further expand on each text. These materials include a critical introduction, a contextual accompaniment, and annotations of the poem itself. Each of us identified what we felt was most important about our chosen text and prepared an introduction for the poem with the aim of providing readers with the necessary information to understand and interpret the text. Each of us has annotated our chosen poem to further illuminate what we felt may need explanation for a reader’s full understanding, including world definitions, historical context, formal features of the text, textual variance, and critical framing. Below each poem, readers will find a contextual appendix that expands on a theme or topic that we felt would enhance reader experience of the selected poem. These appendices may include images, videos, audio, or links to webpages outside the digital collection. Please feel free to watch, listen, and investigate these as you read. We hope that our insights deepen your appreciation for the collection, and excite your curiosity for the rest of Wheatley Peters' work. 
  
 ### Project Navigation
-While our digital edition presents both the poems and paratext in the order they appear in the original first edition printing of _Poems on Various Subjects, Religious and Moral_(1773), readers are welcome to experience Wheatley Peters’s poems in whatever manner interests them. The site is navigable linearly, by theme tags, and by the menu which lists all entries in the collection.
+While our digital edition presents both the poems and paratext in the order they appear in the original first edition printing of _Poems on Various Subjects, Religious and Moral_ (1773), readers are welcome to experience Wheatley Peters’s poems in whatever manner interests them. The site is navigable linearly, by theme tags, and by the menu which lists all entries in the collection.
 
 At this stage, only a select number of poems have been annotated and paired with introductions and appendices; however, all of the poems in _Poems on Various Subjects, Religious and Moral_ can be found in our digital edition, with annotated poems marked in the menu by their editor’s name (located just below the poem’s title). 
  
 ### Phillis Wheatley Peters’ Signed Edition
 You will notice that each poem’s entry is accompanied by scans taken of the poem as it appears in a real-life copy of the first edition. We would like to thank University of South Carolina Libraries for allowing us to use these images. If you would like to see a whole, intact copy of Wheatley Peters’ first edition poetry collection (featuring her signature!), we encourage you to watch this short video from the Museum of American Revolution
  
-{% include feature/video.html objectid="https://www.youtube.com/watch?v=B_s8riuiLvE"}
+{% include feature/video.html objectid="https://www.youtube.com/watch?v=B_s8riuiLvE" }
 
 ### Works Cited
+Buzzard, Laura, and Joseph Black et al., editors. Romantic Poetry and the Romantic Age. The Broadview Anthology of Romantic Poetry, Broadview Press, 2016, pp. XXXVII-LXV.
+
+McBride, Dwight A. “A Rising Tide Lifts All Boats: Phillis Wheatley’s Poems on Various Subjects (1773).” Social Research: An International Quarterly, vol. 89, no. 2, 2022, pp. 369-395. https://doi.org/10.1353/sor.2022.0026.
