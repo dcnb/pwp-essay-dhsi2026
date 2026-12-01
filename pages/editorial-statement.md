@@ -6,10 +6,6 @@ permalink: /editorial-statement.html
 {:.text-center}
 ## Editorial Statement
 
-{% include essay/feature/blockquote.html
-   quote="And while we don’t know why Phillis decided to sign this copy of her book, when I look at it, it seems to say to me that she, in that moment, was feeling like _I am here. I did this, and this is mine_."
-   speaker="Adrienne G. Whaley, Director of Education and Community Engagement at the Museum of American Revolution" %}
-   
 ### Project Description & Mandate
 This project is a digital edition of Phillis Wheatley Peters’ 1773 poetry collection, _Poems on Various Subjects, Religious and Moral_. Compiled by KPU students of ENGL 4300, the aim of the edition is to present Wheatley Peters' poems through questions of style, subject, punctuation and form, considerations of its historical contexts, and exploration of its standing in modern scholarship in order to increase public access and interest in her work.
 
@@ -30,7 +26,11 @@ While our digital edition presents both the poems and paratext in the order they
 At this stage, only a select number of poems have been annotated and paired with introductions and appendices; however, all of the poems in _Poems on Various Subjects, Religious and Moral_ can be found in our digital edition, with annotated poems marked in the menu by their editor’s name (located just below the poem’s title). 
  
 ### Phillis Wheatley Peters’ Signed Edition
-You will notice that each poem’s entry is accompanied by scans taken of the poem as it appears in a real-life copy of the first edition. We would like to thank University of South Carolina Libraries for allowing us to use these images. If you would like to see a whole, intact copy of Wheatley Peters’ first edition poetry collection (featuring her signature!), we encourage you to watch this short video from the Museum of American Revolution
+You will notice that each poem’s entry is accompanied by scans taken of the poem as it appears in a real-life copy of the first edition. We would like to thank University of South Carolina Libraries for allowing us to use these images. If you would like to see a whole, intact copy of Wheatley Peters’ first edition poetry collection (featuring her signature!), we encourage you to watch this short video from the Museum of American Revolution.
+
+{% include essay/feature/blockquote.html
+   quote="And while we don’t know why Phillis decided to sign this copy of her book, when I look at it, it seems to say to me that she, in that moment, was feeling like _I am here. I did this, and this is mine_."
+   speaker="Adrienne G. Whaley, Director of Education and Community Engagement at the Museum of American Revolution" %}
  
 {% include feature/video.html objectid="https://www.youtube.com/watch?v=B_s8riuiLvE" %}
 
