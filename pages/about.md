@@ -21,17 +21,17 @@ Kathryn
 
 Max
 
-Myra Jamal
+Myra
 
 Nareka
 
-Percy Gerard
+Percy
 
 Roma
 
 Rowan
 
-Siama Malik
+Siama
 
 Tarnjit
 
