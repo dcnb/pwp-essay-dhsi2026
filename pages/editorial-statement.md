@@ -8,7 +8,7 @@ permalink: /editorial-statement.html
 
 {% include essay/feature/blockquote.html
    quote="And while we don’t know why Phillis decided to sign this copy of her book, when I look at it, it seems to say to me that she, in that moment, was feeling like _I am here. I did this, and this is mine_."
-   speaker="Adrienne G. Whaley, Director of Education and Community Engagement at the Museum of American Revolution" %}
+   speaker="Adrienne G. Whaley, Director of Education and Community Engagement at the Museum of American Revolution" % }
    
 ### Project Description & Mandate
 This project is a digital edition of Phillis Wheatley Peters’ 1773 poetry collection, _Poems on Various Subjects, Religious and Moral_. Compiled by KPU students of ENGL 4300, the aim of the edition is to present Wheatley Peters' poems through questions of style, subject, punctuation and form, considerations of its historical contexts, and exploration of its standing in modern scholarship in order to increase public access and interest in her work.
