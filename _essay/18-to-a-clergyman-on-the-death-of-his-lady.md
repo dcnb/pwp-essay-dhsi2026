@@ -1,7 +1,7 @@
 ---
 title: To A Clergyman On The Death Of His Lady.
 order: 19
-byline: Tarnjit
+byline: 
 ---
 ## Critical Introduction to "To a Clergyman on the Death of his Lady”
 Phillis Wheatley's “To a Clergyman on the Death of his Lady” explores the relationship between grief, Christian faith, and the promise of eternal life. Addressed to a clergyman whose wife has died, the poem attempts to provide consolation by presenting death as a transition into a heavenly existence. Rather than concentrating on the physical absence of the deceased woman, Wheatley imagines her surrounded by angels, participating in eternal praise, and waiting for her husband to join her. Through religious imagery, musical language, rhetorical questions, and personification, Wheatley transforms an occasion of personal suffering into a meditation on spiritual hope. However, the poem also raises an interesting question about the relationship between emotional grief and religious devotion: must a person overcome sorrow to demonstrate faith, or can grief and faith exist together?
