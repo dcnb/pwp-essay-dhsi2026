@@ -3,6 +3,11 @@ title: Isaiah LXIII. 1-8.
 order: 22
 byline: Cadence Davies
 ---
+<style>
+.aside, .aside-note, aside {
+clear: right !important;
+}
+</style> 
 ## Critical Introduction to "Isaiah lxiii. 1-8"
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A paraphrase of the _Old Testament_ book for which it is named, Phillis Wheatley Peters’s poem "Isaiah lxiii. 1-8" retells the prophecy detailed in _Isaiah's_ sixty-third chapter, comparing the “Almighty Savior['s]” work in a wine press and the righteous vengeance he enacts across a battlefield (Wheatley Peters line 9). Wheatley Peters's musings on the Christian faith are the focus of some of her most well known and, occasionally, controversial poems, such as “On being brought from Africa to America,” the fifth poem included in Wheatley Peters's _Poems on Various Subjects, Religious and Moral._ This poem has been the subject of much criticism by poets and scholars alike (Jeffers 90, Thorn 121), but has also been praised for the complicated rhetorical work that Wheatley Peters accomplishes in its few lines. To better understand the way the author utilizes biblical allusions in "Isaiah lxiii. 1-8," we can look to a reading of this poem by William J. Scheick, which illuminates Wheatley Peters's approach to communicating subversive meaning through careful discussion of the most commonly shared cultural touchstone of her time, Christian theology, as well as the implications this has on her other biblically centred work.
 
