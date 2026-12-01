@@ -3,10 +3,10 @@ layout: docs
 title: Editorial Statement
 permalink: /editorial-statement.html
 ---
-{:.text-center}
+{ :.text-center }
 ## Editorial Statement
 
-{% include essay/feature/blockquote.html
+{ % include essay/feature/blockquote.html
    quote="And while we don’t know why Phillis decided to sign this copy of her book, when I look at it, it seems to say to me that she, in that moment, was feeling like _I am here. I did this, and this is mine_."
    speaker="Adrienne G. Whaley, Director of Education and Community Engagement at the Museum of American Revolution" % }
    
@@ -32,7 +32,7 @@ At this stage, only a select number of poems have been annotated and paired with
 ### Phillis Wheatley Peters’ Signed Edition
 You will notice that each poem’s entry is accompanied by scans taken of the poem as it appears in a real-life copy of the first edition. We would like to thank University of South Carolina Libraries for allowing us to use these images. If you would like to see a whole, intact copy of Wheatley Peters’ first edition poetry collection (featuring her signature!), we encourage you to watch this short video from the Museum of American Revolution
  
-{% include feature/video.html objectid="https://www.youtube.com/watch?v=B_s8riuiLvE" }
+{ % include feature/video.html objectid="https://www.youtube.com/watch?v=B_s8riuiLvE" % }
 
 ### Works Cited
 Buzzard, Laura, and Joseph Black et al., editors. Romantic Poetry and the Romantic Age. The Broadview Anthology of Romantic Poetry, Broadview Press, 2016, pp. XXXVII-LXV.
